@@ -1,0 +1,4 @@
+interface:
+  display_name: "SPM Bundle.module Fix"
+  short_description: "Fix missing Bundle.module in Swift Package Manager targets"
+  default_prompt: "Use $spm-bundle-module-fix to fix the 'type Bundle has no member module' build error by adding resources to the SPM target."
